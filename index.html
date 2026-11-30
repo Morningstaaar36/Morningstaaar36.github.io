@@ -1,332 +1,529 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shahraz Hussain Siyam</title>
-<meta name="description" content="CSE student at BUET. AI systems, embedded hardware and web services.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    color-scheme: dark;
-    --bg: #0D0D10;
-    --box: #16161B;
-    --box-line: #2C2C35;
-    --white: #FFFFFF;
-    --body: #D3D6E0;
-    --muted: #A9AEC0;
-    --link: #8FB0FF;
-    --tech: #86D9B8;
-    --sand: #E8C98A;
-    --lav: #BDAEF5;
-  }
-
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--body); font: 400 1rem/1.7 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  main { max-width: 1120px; margin: 0 auto; padding: 48px 28px 64px; }
-  a { color: var(--link); text-underline-offset: 3px; }
-  a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
-
-  /* intro */
-  h1 { font-size: 2rem; line-height: 1.2; font-weight: 600; color: var(--white); margin: 0 0 4px; letter-spacing: -0.015em; }
-  .role { color: var(--muted); margin: 0 0 16px; }
-  .links { margin: 0 0 24px; }
-  header p:last-child { color: var(--body); font-size: 1.08rem; max-width: 40em; margin: 0 0 28px; }
-
-  /* every section and project sits in its own box */
-  section, .project { background: var(--box); border: 1px solid var(--box-line); border-radius: 12px; padding: 24px 26px; margin-bottom: 20px; }
-  h2 { font-size: 1.1rem; font-weight: 600; color: var(--sand); margin: 0 0 16px; }
-  section.bare { background: none; border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 20px; }
-  section.bare h2 { margin: 16px 0 0; font-size: 1.3rem; }
-  .top > section { margin-bottom: 20px; }
-  @media (min-width: 900px) { dl { grid-template-columns: repeat(3, 1fr); gap: 22px 32px; } dl > div dt { margin-top: 0; } ul.plain { columns: 2; column-gap: 40px; } }
-  p { margin: 0 0 14px; }
-
-  ul.plain { margin: 0; padding-left: 20px; }
-  ul.plain li { margin-bottom: 4px; }
-  ul.plain li::marker { color: var(--tech); }
-
-  dl { margin: 0; display: grid; gap: 18px; }
-  dt { font-weight: 600; color: var(--link); margin-top: 14px; }
-  dt:first-child { margin-top: 0; }
-  dd { margin: 2px 0 0; color: var(--body); }
-
-  .project { position: relative; display: grid; gap: 20px 40px; margin: 0; padding: 24px 28px; transition: border-color .15s; }
-  @media (min-width: 900px) { .project { grid-template-columns: 340px 1fr; } }
-  .project:hover, .project:focus-within { border-color: var(--link); }
-  .kicker { color: var(--tech); font-size: .85rem; font-weight: 500; margin: 0 0 4px; }
-  .project h3 { font-size: 1.25rem; line-height: 1.35; font-weight: 600; margin: 0 0 14px; }
-  .project h3 a { color: var(--white); text-decoration: none; }
-  .project h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
-  .project h3 a:focus-visible { outline: none; }
-  .project p { margin: 0; }
-  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-  .facts li { font-size: .84rem; color: #CFEFE3; background: #1B2623; border: 1px solid #2F4A41; border-radius: 999px; padding: 3px 12px; }
-  .project .stack { color: var(--muted); font-size: .85rem; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--box-line); }
-  .pr h4 { font-size: .9rem; font-weight: 600; color: var(--lav); margin: 0 0 4px; }
-  .pr p { margin: 0 0 16px; }
-  .open { display: inline-block; color: var(--link); font-weight: 600; font-size: .92rem; }
-  .project:hover .open { text-decoration: underline; text-underline-offset: 4px; }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-  footer { margin-top: 40px; color: var(--muted); font-size: .9rem; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>Shahraz Hussain Siyam · Engineering Portfolio</title>
+  <meta name="description" content="Shahraz Hussain Siyam, CSE undergraduate at BUET. Selected work in full-stack web systems, practical AI and automation, and embedded hardware.">
+  <meta name="theme-color" content="#060908">
+  <meta name="author" content="Shahraz Hussain Siyam">
+  <link rel="canonical" href="https://morningstaaar36.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Shahraz Hussain Siyam">
+  <meta property="og:title" content="Shahraz Hussain Siyam · Engineering Portfolio">
+  <meta property="og:description" content="Selected work in web systems, practical AI and automation, and embedded hardware.">
+  <meta property="og:url" content="https://morningstaaar36.github.io/">
+  <meta property="og:image" content="https://morningstaaar36.github.io/assets/social-card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shahraz Hussain Siyam · Engineering Portfolio · CSE undergraduate at BUET.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shahraz Hussain Siyam · Engineering Portfolio">
+  <meta name="twitter:description" content="Selected work in web systems, practical AI and automation, and embedded hardware.">
+  <meta name="twitter:image" content="https://morningstaaar36.github.io/assets/social-card.jpg">
+  <meta name="twitter:image:alt" content="Shahraz Hussain Siyam · Engineering Portfolio · CSE undergraduate at BUET.">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+  <script src="./assets/atmosphere.js" defer></script>
 </head>
-<body>
-<main>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true" width="0" height="0">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7M15 22v-3.5c.1-1-.3-1.9-1-2.5 3.4-.4 7-1.7 7-7.5a6 6 0 0 0-1.6-4.2 5.7 5.7 0 0 0-.2-4.2s-1.3-.4-4.2 1.6a14.5 14.5 0 0 0-6 0C6.1-.3 4.8.1 4.8.1a5.7 5.7 0 0 0-.2 4.2A6 6 0 0 0 3 8.6c0 5.8 3.6 7.1 7 7.5-.7.6-1.1 1.5-1 2.5V22" transform="translate(1 2) scale(.91)"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z"/></symbol>
+    <symbol id="i-spot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4m-6 4v-4h12v4"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8m-8 4h6"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-12h-6Z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1"/><rect x="9" y="9" width="6" height="6" rx=".5"/><path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s7-3.8 7-10V5l-7-3-7 3v7c0 6.2 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16l4-5 3 2 5-6"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 10v10M3 7l9 5 9-5"/></symbol>
+    <symbol id="i-orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-45 12 12)"/><circle cx="12" cy="12" r=".7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="i-motion" viewBox="0 0 24 24"><path d="M2 12h3l3-6 4 12 4-12 3 6h3"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="atmosphere" aria-hidden="true"><canvas id="atmosphere"></canvas></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-  <header>
-    <h1>Shahraz Hussain Siyam</h1>
-    <p class="role">CSE student at BUET</p>
-    <p class="links"><a href="https://github.com/Morningstaaar36">GitHub</a></p>
-    <p>I build AI systems, embedded hardware and web services, and I test them on real data until they hold up.</p>
+  <header class="utility-bar">
+    <div class="site-width utility-inner">
+      <a class="wordmark" href="#top" aria-label="Portfolio, back to top">
+        <span class="monogram" aria-hidden="true">SHS</span>
+        <span>Portfolio</span>
+      </a>
+      <div class="utility-actions">
+        <button class="utility-button motion-button" type="button" aria-label="Background motion" aria-pressed="false" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-motion"/></svg><span>Motion: <span data-motion-state>Off</span></span>
+        </button>
+        <button class="utility-button palette-trigger" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>Search</span><kbd class="key-hint" aria-hidden="true">⌘K</kbd>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <div class="top">
-  <section>
-    <h2>Interests</h2>
-    <ul class="plain">
-      <li>Fair and reliable machine learning on graphs</li>
-      <li>Language-model systems that check their own answers</li>
-      <li>Distributed backends</li>
-      <li>Machine learning and quantum computing for chemistry and drug discovery</li>
-      <li>Embedded hardware</li>
-    </ul>
-  </section>
+  <div class="site-width layout">
+    <aside class="profile" aria-labelledby="profile-name">
+      <h1 id="profile-name"><span>Shahraz</span> <span>Hussain</span> <span>Siyam</span></h1>
+      <p class="profile-role">CSE undergraduate at BUET</p>
+      <p class="bio">I build web systems, practical AI tools, and embedded hardware.</p>
 
-  <section>
-    <h2>Skills</h2>
-    <dl>
-      <div><dt>Languages</dt><dd>Python, Java, TypeScript and JavaScript, C, C++, SQL, assembly.</dd></div>
+      <nav class="section-nav" aria-label="On this page">
+        <a href="#work" aria-current="location">Selected work</a>
+        <a href="#archive">More projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-      <div><dt>Hardware and low-level</dt><dd>ATmega32 microcontrollers, bare-metal C, digital logic in Logisim, MIPS and 8086 assembly.</dd></div>
+      <div class="profile-actions">
+        <a class="button" id="profile-github" href="https://github.com/Morningstaaar36" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+        <a class="button" href="https://linkedin.com/in/shahraz-hussain-siyam-6338a1345" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a class="button" href="mailto:hussainshahraz720@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <a class="button" id="profile-cv" href="./cv.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+      </div>
+    </aside>
 
-      <div><dt>AI and machine learning</dt><dd>LLMs, LangChain agents, RAG (answering from retrieved documents), structured prompting, PyTorch and PyTorch Geometric, graph neural networks, multimodal learning, embeddings, Qdrant.</dd></div>
+    <div class="showcase">
+      <main id="main" tabindex="-1">
+        <div id="projects">
+          <section id="work" class="work-section" aria-labelledby="work-title">
+            <div class="section-heading">
+              <h2 id="work-title" tabindex="-1">Selected work</h2>
+            </div>
+            <div class="controls" id="project-controls" hidden>
+              <div class="control-top">
+                <div class="categories" role="group" aria-label="Project category">
+                  <button class="filter" type="button" data-category-filter="all" aria-pressed="true">All <span>15</span></button>
+                  <button class="filter" type="button" data-category-filter="web" aria-pressed="false">Web &amp; Systems <span>3</span></button>
+                  <button class="filter" type="button" data-category-filter="automation" aria-pressed="false">Automation &amp; AI <span>5</span></button>
+                  <button class="filter" type="button" data-category-filter="research" aria-pressed="false">Data &amp; Research <span>5</span></button>
+                  <button class="filter" type="button" data-category-filter="hardware" aria-pressed="false">Hardware &amp; Embedded <span>2</span></button>
+                </div>
+              </div>
+              <div class="control-bottom">
+                <div class="quick-skills" role="group" aria-label="Technology filters">
+                  <span class="eyebrow">Stack</span>
+                  <button type="button" class="pill" disabled data-tech="React" aria-pressed="false">React</button><button type="button" class="pill" disabled data-tech="Spring Boot" aria-pressed="false">Spring Boot</button><button type="button" class="pill" disabled data-tech="Django" aria-pressed="false">Django</button><button type="button" class="pill" disabled data-tech="PostgreSQL" aria-pressed="false">PostgreSQL</button><button type="button" class="pill" disabled data-tech="FastAPI" aria-pressed="false">FastAPI</button><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button><button type="button" class="pill" disabled data-tech="C" aria-pressed="false">C</button>
+                </div>
+                <button class="text-button" type="button" data-reset disabled>Reset filters</button>
+              </div>
+              <p class="result-count" id="result-count" role="status" aria-atomic="true">15 projects</p>
+            </div>
+            <div class="empty-state" hidden>
+              <p>No projects match these filters.</p>
+              <button type="button" class="button button--small" data-reset>Show all projects</button>
+            </div>
+            <div class="featured-grid project-grid" aria-label="Featured projects">
+              <article class="project project--lead" id="nearmisslens" data-category="automation" data-reveal aria-labelledby="nearmisslens-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-spot"/></svg></span>
+                      <span class="project-category">Automation &amp; AI</span><span class="live"><span></span>Live</span>
+                    </div>
+                    <h3 id="nearmisslens-title" tabindex="-1">NearMissLens</h3>
+                    <p class="project-summary">Find close calls in street footage before they show up in crash records.</p>
+                    <ol class="project-flow" aria-label="NearMissLens video analysis">
+                      <li>Drone footage</li>
+                      <li>Road-user tracks</li>
+                      <li>Flagged close calls</li>
+                    </ol>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="SAM 3.1" aria-pressed="false">SAM 3.1</button></li><li><button type="button" class="pill" disabled data-tech="OpenCV" aria-pressed="false">OpenCV</button></li><li><button type="button" class="pill" disabled data-tech="ffmpeg" aria-pressed="false">ffmpeg</button></li><li><button type="button" class="pill" disabled data-tech="Modal" aria-pressed="false">Modal</button></li></ul>
+                    <div class="project-actions"><a class="button button--small button--primary" href="https://hussainshahraz720--nearmisslens-copilot-web.us-east.modal.run" target="_blank" rel="noopener noreferrer"><span>Live App</span></a><a class="button button--small" href="https://youtu.be/WjMjqWtJCO4" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>2:45 Video Demo</span></a><a class="button button--small" href="https://morningstaaar36.github.io/nearmisslens/" target="_blank" rel="noopener noreferrer"><span>Saved Results</span></a><a class="button button--small" href="https://github.com/Morningstaaar36/nearmisslens" target="_blank" rel="noopener noreferrer" aria-label="GitHub for NearMissLens"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for NearMissLens"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Crash records show where people have already been hurt. Street footage can also show the close calls worth reviewing.</p></div>
+                    <div><h4>Under the hood</h4><p>SAM 3.1 segments road users in drone footage. The app smooths their tracks and flags encounters by time to collision and post-encroachment time, the gap between two road users passing through the same space. Saved results let you inspect a run without starting one.</p></div>
+                    <div><h4>My role</h4><p>I led development of the video-analysis pipeline, from segmentation and tracking to the rules that flag close calls.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="teamsync" data-category="web" data-reveal aria-labelledby="teamsync-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg></span>
+                      <span class="project-category">Web &amp; Systems</span>
+                    </div>
+                    <h3 id="teamsync-title" tabindex="-1">TeamSync</h3>
+                    <p class="project-summary">Projects, tasks, chat and a feed, built as services that communicate through events.</p>
+                    <ul class="facts" aria-label="Project facts"><li class="recognition">Therap JavaFest Top 10</li><li>Kafka events</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Spring Boot" aria-pressed="false">Spring Boot</button></li><li><button type="button" class="pill" disabled data-tech="Kafka" aria-pressed="false">Kafka</button></li><li><button type="button" class="pill" disabled data-tech="PostgreSQL" aria-pressed="false">PostgreSQL</button></li><li><button type="button" class="pill" disabled data-tech="Docker" aria-pressed="false">Docker</button></li><li><button type="button" class="pill" disabled data-tech="FastAPI" aria-pressed="false">FastAPI</button></li><li><button type="button" class="pill" disabled data-tech="LangChain" aria-pressed="false">LangChain</button></li><li><button type="button" class="pill" disabled data-tech="Qdrant" aria-pressed="false">Qdrant</button></li><li><button type="button" class="pill" disabled data-tech="React" aria-pressed="false">React</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/teamsync" target="_blank" rel="noopener noreferrer" aria-label="GitHub for TeamSync"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for TeamSync"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A team needs to manage projects and tasks, talk about them, and get updates in one place.</p></div>
+                    <div><h4>Under the hood</h4><p>Spring Boot services sit behind an API gateway and use their own databases. Kafka events and WebSockets deliver updates. A FastAPI service retrieves team context from Qdrant for the Q&amp;A assistant.</p></div>
+                    <div><h4>My role</h4><p>I worked on the user, feed, messaging and notification services. I wired up service calls and Kafka events, integrated the AI backend, and set up Docker and demo data.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="uniworld" data-category="web" data-reveal aria-labelledby="uniworld-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span>
+                      <span class="project-category">Web &amp; Systems</span>
+                    </div>
+                    <h3 id="uniworld-title" tabindex="-1">UniWorld Gateway</h3>
+                    <p class="project-summary">Apply to several university programmes with one set of records and documents.</p>
+                    <ul class="facts" aria-label="Project facts"><li>One form, many programmes</li><li>Checks for missing sections</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Django" aria-pressed="false">Django</button></li><li><button type="button" class="pill" disabled data-tech="PostgreSQL" aria-pressed="false">PostgreSQL</button></li><li><button type="button" class="pill" disabled data-tech="SQL" aria-pressed="false">SQL</button></li><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/UniWorld-Gateway" target="_blank" rel="noopener noreferrer" aria-label="GitHub for UniWorld Gateway"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for UniWorld Gateway"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Applying to multiple universities usually means typing the same academic records and test scores into every portal.</p></div>
+                    <div><h4>Under the hood</h4><p>Django saves progress section by section and lists what is missing before submission. Students upload PDFs and attach the same application to multiple programmes. PostgreSQL stored functions handle data operations such as programme rankings.</p></div>
+                    <div><h4>My role</h4><p>I built the full-stack portal and wrote the SQL data layer, including the stored functions.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="gridwise" data-category="automation" data-reveal aria-labelledby="gridwise-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+                      <span class="project-category">Automation &amp; AI</span>
+                    </div>
+                    <h3 id="gridwise-title" tabindex="-1">GridWise</h3>
+                    <p class="project-summary">Turn a campus operator’s plain-English notes into a day-ahead power schedule.</p>
+                    <ul class="facts" aria-label="Project facts"><li>BUP CSE Fest 2026 entry</li><li>24-hour power plan</li><li>Independent schedule check</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="FastAPI" aria-pressed="false">FastAPI</button></li><li><button type="button" class="pill" disabled data-tech="SciPy" aria-pressed="false">SciPy</button></li><li><button type="button" class="pill" disabled data-tech="Docker" aria-pressed="false">Docker</button></li><li><button type="button" class="pill" disabled data-tech="Azure" aria-pressed="false">Azure</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://gridwise.mangowater-ca3ac31c.southeastasia.azurecontainerapps.io/health" target="_blank" rel="noopener noreferrer" aria-label="GridWise API Health (JSON response)" data-search-terms="Azure health check"><span>API Health</span></a><a class="button button--small" href="https://github.com/Morningstaaar36/gridwise-llm-energy-optimizer" target="_blank" rel="noopener noreferrer" aria-label="GitHub for GridWise"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for GridWise"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A note about washing solar panels can change tomorrow’s power plan. A moved registration deadline can’t. GridWise works out which notes matter.</p></div>
+                    <div><h4>Under the hood</h4><p>A language model translates notes into typed constraints. A linear-programming solver finds the cheapest schedule that obeys them, and a separate verifier replays the plan before it is returned.</p></div>
+                    <div><h4>My role</h4><p>I built the language-model layer and its guardrails, the FastAPI service, the evaluation harness and the Azure deployment. My teammate built the optimisation core and replay verifier.</p></div>
+                    <figure class="project-preview">
+                      <img src="./assets/gridwise-architecture.webp" width="1600" height="473" loading="lazy" decoding="async"
+                        alt="GridWise pipeline. Operator notes pass through model guardrails and a constraint compiler. The solver calculates a schedule, and independent replay verifies it before the API returns a plan.">
+                      <figcaption><a href="./assets/gridwise-architecture.webp">Open full-size architecture diagram</a></figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="nagormind" data-category="automation" data-reveal aria-labelledby="nagormind-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg></span>
+                      <span class="project-category">Automation &amp; AI</span>
+                    </div>
+                    <h3 id="nagormind-title" tabindex="-1">NagorMind (ImpactAI)</h3>
+                    <p class="project-summary">Ask a question about Dhaka’s streets or services and see the answer on a map.</p>
+                    <ul class="facts" aria-label="Project facts"><li>13 tools</li><li>Map-based answers</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Node.js" aria-pressed="false">Node.js</button></li><li><button type="button" class="pill" disabled data-tech="LangChain" aria-pressed="false">LangChain</button></li><li><button type="button" class="pill" disabled data-tech="React" aria-pressed="false">React</button></li><li><button type="button" class="pill" disabled data-tech="WebSockets" aria-pressed="false">WebSockets</button></li><li><button type="button" class="pill" disabled data-tech="Redis" aria-pressed="false">Redis</button></li><li><button type="button" class="pill" disabled data-tech="Leaflet" aria-pressed="false">Leaflet</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/ImpactAI" target="_blank" rel="noopener noreferrer" aria-label="GitHub for NagorMind (ImpactAI)"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for NagorMind (ImpactAI)"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Dhaka’s planning data sits across map layers, sensors and procurement records. Finding out how well hospitals serve a neighbourhood takes a lot of digging.</p></div>
+                    <div><h4>Under the hood</h4><p>An agent decides which tools to call across OpenStreetMap, air quality, planning standards and public spending records. It streams its steps and returns the results for a map display.</p></div>
+                    <div><h4>My role</h4><p>I wrote the server, streaming agent and first versions of the 13 tools. I assembled the datasets and added the cache. My teammate designed and built the map front end.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="robot-car" data-category="hardware" data-reveal aria-labelledby="robot-car-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg></span>
+                      <span class="project-category">Hardware &amp; Embedded</span>
+                    </div>
+                    <h3 id="robot-car-title" tabindex="-1">Voice-Controlled Robot Car</h3>
+                    <p class="project-summary">Say “left” and the car turns. It stops when there’s an obstacle.</p>
+                    <ul class="facts" aria-label="Project facts"><li>CSE 316 team project</li><li>Phone voice and button control</li><li>Front and rear distance sensing</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="C" aria-pressed="false">C</button></li><li><button type="button" class="pill" disabled data-tech="ATmega32" aria-pressed="false">ATmega32</button></li><li><button type="button" class="pill" disabled data-tech="Bluetooth" aria-pressed="false">Bluetooth</button></li><li><button type="button" class="pill" disabled data-tech="Proteus" aria-pressed="false">Proteus</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/CSE_316" target="_blank" rel="noopener noreferrer" aria-label="GitHub for Voice-Controlled Robot Car"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for Voice-Controlled Robot Car"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A phone-controlled car should stop on its own when the person driving it can’t see an obstacle.</p></div>
+                    <div><h4>Under the hood</h4><p>An ATmega32 takes commands from a phone over HC-05 Bluetooth and drives two motors through an L298N. Front and rear HC-SR04 sensors make the car stop before it hits an obstacle.</p></div>
+                    <div><h4>My role</h4><p>I worked on the bare-metal C firmware and tested the Bluetooth link, motor controls and distance sensors before integrating them with my CSE 316 teammates.</p></div>
+                  </div>
+                </details>
+              </article>
+            </div>
+          </section>
 
-      <div><dt>Backend</dt><dd>Java Spring Boot, microservices, Kafka (messaging between services), FastAPI, Django, PostgreSQL, Redis, Node.js, WebSockets, REST, JWT, React.</dd></div>
+          <section id="archive" class="archive-section" aria-labelledby="archive-title">
+            <div class="section-heading">
+              <h2 id="archive-title" tabindex="-1">More projects</h2>
+            </div>
+            <div class="archive-grid project-grid">
+              <article class="project" id="moderation" data-category="web" data-reveal aria-labelledby="moderation-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+                      <span class="project-category">Web &amp; Systems</span>
+                    </div>
+                    <h3 id="moderation-title" tabindex="-1">Moderation Platform (Reddit-Clone)</h3>
+                    <p class="project-summary">Keep rules enforceable across a community site’s separate services.</p>
+                    <ul class="facts" aria-label="Project facts"><li>Lock, pin, remove and ban</li><li>YAML moderation rules</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Spring Boot" aria-pressed="false">Spring Boot</button></li><li><button type="button" class="pill" disabled data-tech="React" aria-pressed="false">React</button></li><li><button type="button" class="pill" disabled data-tech="Java" aria-pressed="false">Java</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/Reddit-Clone" target="_blank" rel="noopener noreferrer" aria-label="GitHub for Moderation Platform (Reddit-Clone)"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for Moderation Platform (Reddit-Clone)"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A Reddit-style site needs tools for moderators to act on posts and enforce the rules of individual communities.</p></div>
+                    <div><h4>Under the hood</h4><p>React talks to separate services for communities, content, moderation and messaging. Moderators can write YAML rules and review a moderation queue and log.</p></div>
+                    <div><h4>My role</h4><p>I built end-to-end post moderation actions and cross-service community bans, enforced moderator-only community edits, and fixed issues in the moderation flow.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="synapsesupply" data-category="automation" data-reveal aria-labelledby="synapsesupply-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
+                      <span class="project-category">Automation &amp; AI</span>
+                    </div>
+                    <h3 id="synapsesupply-title" tabindex="-1">SynapseSupply</h3>
+                    <p class="project-summary">Forecast what shops need and what a central warehouse can supply.</p>
+                    <ul class="facts" aria-label="Project facts"><li>7-day forecast</li><li>Synthetic sales data</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="PyTorch" aria-pressed="false">PyTorch</button></li><li><button type="button" class="pill" disabled data-tech="PostgreSQL" aria-pressed="false">PostgreSQL</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/SynapseSupply" target="_blank" rel="noopener noreferrer" aria-label="GitHub for SynapseSupply"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for SynapseSupply"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Shops can run out before Eid and end up with too much stock in the monsoon, while one warehouse has to distribute a limited supply.</p></div>
+                    <div><h4>Under the hood</h4><p>Two neural networks forecast shop demand and warehouse supply. A PostgreSQL schema records requests and decisions. The data is synthetic, so the tests demonstrate the method on simulated sales.</p></div>
+                    <div><h4>My role</h4><p>I built the synthetic sales data generator and both forecasting models. My teammate wrote the database schema and data-access layer.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="showtime" data-category="automation" data-reveal aria-labelledby="showtime-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg></span>
+                      <span class="project-category">Automation &amp; AI</span>
+                    </div>
+                    <h3 id="showtime-title" tabindex="-1">Showtime: Red Team Night</h3>
+                    <p class="project-summary">Test a crowd-safety plan in an interactive 3D venue before an event.</p>
+                    <ul class="facts" aria-label="Project facts"><li>3D planning studio</li><li>Sandboxed simulation</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="React" aria-pressed="false">React</button></li><li><button type="button" class="pill" disabled data-tech="FastAPI" aria-pressed="false">FastAPI</button></li><li><button type="button" class="pill" disabled data-tech="JuPedSim" aria-pressed="false">JuPedSim</button></li><li><button type="button" class="pill" disabled data-tech="Docker" aria-pressed="false">Docker</button></li><li><button type="button" class="pill" disabled data-tech="NVIDIA Nemotron" aria-pressed="false">NVIDIA Nemotron</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/Showtime" target="_blank" rel="noopener noreferrer" aria-label="GitHub for Showtime: Red Team Night"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for Showtime: Red Team Night"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Event planners need to see how layout and routing choices affect crowd movement before people arrive.</p></div>
+                    <div><h4>Under the hood</h4><p>AI agents propose and review plans. JuPedSim compares crowd movement before and after changes in a sandboxed simulation. The 3D studio lets a planner review the venue and the results.</p></div>
+                    <div><h4>My role</h4><p>I led development and built the GitHub Actions workflow and the Compose and Caddy setup that serves the app over HTTPS.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="sfugag" data-category="research" data-reveal aria-labelledby="sfugag-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg></span>
+                      <span class="project-category">Data &amp; Research</span>
+                    </div>
+                    <h3 id="sfugag-title" tabindex="-1">SFUGAG</h3>
+                    <p class="project-summary">Help graph models stay fair when moved to an unlabelled network.</p>
+                    <ul class="facts" aria-label="Project facts"><li>No source data or target labels</li><li>First-author paper under review</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="PyTorch" aria-pressed="false">PyTorch</button></li><li><button type="button" class="pill" disabled data-tech="PyTorch Geometric" aria-pressed="false">PyTorch Geometric</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/SFUGAG" target="_blank" rel="noopener noreferrer" aria-label="GitHub for SFUGAG"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for SFUGAG"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A graph model can become less fair on a new network. Many adaptation methods depend on labels or the original training data, which may be unavailable.</p></div>
+                    <div><h4>Under the hood</h4><p>The method starts from a frozen task encoder and a small sensitive-attribute head. It adapts from node features and links on the new graph and rejects updates that hurt fairness or accuracy.</p></div>
+                    <div><h4>My role</h4><p>I’m the first author and co-developed the implementation and experiments.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="canonnet" data-category="research" data-reveal aria-labelledby="canonnet-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg></span>
+                      <span class="project-category">Data &amp; Research</span>
+                    </div>
+                    <h3 id="canonnet-title" tabindex="-1">CanonNet</h3>
+                    <p class="project-summary">Stand tilted 3D scans upright with rules based on geometry.</p>
+                    <ul class="facts" aria-label="Project facts"><li>21 object classes</li><li>No training for orientation</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="NumPy" aria-pressed="false">NumPy</button></li><li><button type="button" class="pill" disabled data-tech="Point clouds" aria-pressed="false">Point clouds</button></li><li><button type="button" class="pill" disabled data-tech="S3DIS" aria-pressed="false">S3DIS</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/geo_canon" target="_blank" rel="noopener noreferrer" aria-label="GitHub for CanonNet"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for CanonNet"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Two scans of the same object can arrive at different angles and be hard to compare.</p></div>
+                    <div><h4>Under the hood</h4><p>The pipeline finds principal axes, checks symmetry and applies object-class rules to pick a standard pose. The repo contains an interactive demo you can run locally.</p></div>
+                    <div><h4>My role</h4><p>I prepared the S3DIS room data, reproduced the 21-class evaluation and wrote up the results. The orientation pipeline is the original author’s work.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="saca-tox" data-category="research" data-reveal aria-labelledby="saca-tox-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg></span>
+                      <span class="project-category">Data &amp; Research</span>
+                    </div>
+                    <h3 id="saca-tox-title" tabindex="-1">SACA-Tox</h3>
+                    <p class="project-summary">Predict molecule toxicity from both its structure and its text representation.</p>
+                    <ul class="facts" aria-label="Project facts"><li>Six standard tests</li><li>Held-out AUROC 0.84–0.99</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="PyTorch" aria-pressed="false">PyTorch</button></li><li><button type="button" class="pill" disabled data-tech="PyTorch Geometric" aria-pressed="false">PyTorch Geometric</button></li><li><button type="button" class="pill" disabled data-tech="ChemBERTa" aria-pressed="false">ChemBERTa</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/Toxicity_Prediction" target="_blank" rel="noopener noreferrer" aria-label="GitHub for SACA-Tox"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for SACA-Tox"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A molecule’s atoms and bonds tell part of the story. Its SMILES string gives a second way to represent it for toxicity prediction.</p></div>
+                    <div><h4>Under the hood</h4><p>A graph neural network reads atoms and bonds, and frozen ChemBERTa reads the SMILES string. A shared anchor aligns the views before a gated block combines them for prediction.</p></div>
+                    <div><h4>My role</h4><p>I’m a co-first author and contributed training and inference code.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="drug-target" data-category="research" data-reveal aria-labelledby="drug-target-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg></span>
+                      <span class="project-category">Data &amp; Research</span>
+                    </div>
+                    <h3 id="drug-target-title" tabindex="-1">Drug–Target Affinity</h3>
+                    <p class="project-summary">Estimate how well a drug binds to a protein the model hasn’t seen before.</p>
+                    <ul class="facts" aria-label="Project facts"><li>Cold-start evaluation</li><li>Davis kinase benchmark</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="PyTorch" aria-pressed="false">PyTorch</button></li><li><button type="button" class="pill" disabled data-tech="Graph Transformers" aria-pressed="false">Graph Transformers</button></li><li><button type="button" class="pill" disabled data-tech="ESM-2" aria-pressed="false">ESM-2</button></li><li><button type="button" class="pill" disabled data-tech="ChemBERTa" aria-pressed="false">ChemBERTa</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/CSE_330_PROJECT" target="_blank" rel="noopener noreferrer" aria-label="GitHub for Drug–Target Affinity"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for Drug–Target Affinity"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A useful binding model has to make predictions for drugs and proteins that were absent from training.</p></div>
+                    <div><h4>Under the hood</h4><p>Graph encoders learn molecule and protein similarities from ChemBERTa and ESM-2. Attention links drug atoms to residues in the binding pocket. We evaluated the model with strict splits on the Davis benchmark.</p></div>
+                    <div><h4>My role</h4><p>I worked on the graph-encoder and binding model with two teammates for our machine-learning course.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="quantum-molecules" data-category="research" data-reveal aria-labelledby="quantum-molecules-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-orbit"/></svg></span>
+                      <span class="project-category">Data &amp; Research</span>
+                    </div>
+                    <h3 id="quantum-molecules-title" tabindex="-1">Molecules on a Quantum Computer</h3>
+                    <p class="project-summary">Trace how a molecule’s energy changes when its atoms move.</p>
+                    <ul class="facts" aria-label="Project facts"><li>692 optimisations checked</li><li>One run on IBM Quantum</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button></li><li><button type="button" class="pill" disabled data-tech="VQE" aria-pressed="false">VQE</button></li><li><button type="button" class="pill" disabled data-tech="IBM Quantum" aria-pressed="false">IBM Quantum</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/CSE-402-Numerical-Analysis-Simulation-and-Modeling-Project" target="_blank" rel="noopener noreferrer" aria-label="GitHub for Molecules on a Quantum Computer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for Molecules on a Quantum Computer"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>Chemists need curves that show how a molecule’s energy changes as its atoms stretch, bend or twist.</p></div>
+                    <div><h4>Under the hood</h4><p>Across 23 scans of 11 molecules, we used the variational quantum eigensolver and checked the results against exact energies. Polynomial and spline fits reconstructed curves from sparse points.</p></div>
+                    <div><h4>My role</h4><p>I owned the BeH₂ and O₂ studies and their interpolation analysis. I also ran the hydrogen experiment on an IBM Quantum processor.</p></div>
+                  </div>
+                </details>
+              </article>
+              <article class="project" id="mips" data-category="hardware" data-reveal aria-labelledby="mips-title">
+                <div class="project-layout">
+                  <div class="project-content">
+                    <div class="project-meta">
+                      <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg></span>
+                      <span class="project-category">Hardware &amp; Embedded</span>
+                    </div>
+                    <h3 id="mips-title" tabindex="-1">MIPS Processor</h3>
+                    <p class="project-summary">Build a working single-cycle processor from logic gates in Logisim.</p>
+                    <ul class="facts" aria-label="Project facts"><li>16 instructions</li><li>Custom assembler</li><li>CSE 210 team project</li></ul>
+                    <ul class="stack" aria-label="Technologies"><li><button type="button" class="pill" disabled data-tech="Logisim" aria-pressed="false">Logisim</button></li><li><button type="button" class="pill" disabled data-tech="C++" aria-pressed="false">C++</button></li><li><button type="button" class="pill" disabled data-tech="MIPS Assembly" aria-pressed="false">MIPS Assembly</button></li></ul>
+                    <div class="project-actions"><a class="button button--small" href="https://github.com/Morningstaaar36/CSE_210" target="_blank" rel="noopener noreferrer" aria-label="GitHub for MIPS Processor"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></div>
+                  </div>
+                </div>
+                <details class="project-details">
+                  <summary aria-label="How it works for MIPS Processor"><span>How it works</span><span class="disclosure-icon" aria-hidden="true"></span></summary>
+                  <div class="details-body">
+                    <div><h4>What it is</h4><p>A processor design has to turn an instruction into the right register, memory and ALU operations in one clock cycle.</p></div>
+                    <div><h4>Under the hood</h4><p>A simulated datapath connects a register file, memory, an ALU and a control unit. A C++ assembler produces machine code for arithmetic, memory, branch and jump instructions.</p></div>
+                    <div><h4>My role</h4><p>I co-built and simulated the processor with my CSE 210 lab group.</p></div>
+                  </div>
+                </details>
+              </article>
+            </div>
+          </section>
+        </div>
 
-      <div><dt>Deployment</dt><dd>Docker (apps packaged to run anywhere), Azure Container Apps, CI/CD, Git.</dd></div>
+        <section id="skills" class="skills-section" aria-labelledby="skills-title">
+          <div class="section-heading">
+            <h2 id="skills-title">Skills</h2>
+            <p class="skills-hint" hidden>Select a skill to see where I used it.</p>
+          </div>
+          <div class="skill-grid">
+            <div class="skill-group" data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg>Web &amp; Systems</h3><div class="skill-pills"><button type="button" class="pill" disabled data-tech="React" aria-pressed="false">React</button><button type="button" class="pill" disabled data-tech="Spring Boot" aria-pressed="false">Spring Boot</button><button type="button" class="pill" disabled data-tech="Django" aria-pressed="false">Django</button><button type="button" class="pill" disabled data-tech="PostgreSQL" aria-pressed="false">PostgreSQL</button><button type="button" class="pill" disabled data-tech="Kafka" aria-pressed="false">Kafka</button><button type="button" class="pill" disabled data-tech="FastAPI" aria-pressed="false">FastAPI</button></div></div>
+            <div class="skill-group" data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg>Automation &amp; AI</h3><div class="skill-pills"><button type="button" class="pill" disabled data-tech="Python" aria-pressed="false">Python</button><button type="button" class="pill" disabled data-tech="LangChain" aria-pressed="false">LangChain</button><button type="button" class="pill" disabled data-tech="OpenCV" aria-pressed="false">OpenCV</button><button type="button" class="pill" disabled data-tech="Docker" aria-pressed="false">Docker</button><button type="button" class="pill" disabled data-tech="Redis" aria-pressed="false">Redis</button><button type="button" class="pill" disabled data-tech="Modal" aria-pressed="false">Modal</button></div></div>
+            <div class="skill-group" data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Data &amp; Research</h3><div class="skill-pills"><button type="button" class="pill" disabled data-tech="PyTorch" aria-pressed="false">PyTorch</button><button type="button" class="pill" disabled data-tech="PyTorch Geometric" aria-pressed="false">PyTorch Geometric</button><button type="button" class="pill" disabled data-tech="NumPy" aria-pressed="false">NumPy</button><button type="button" class="pill" disabled data-tech="SciPy" aria-pressed="false">SciPy</button><button type="button" class="pill" disabled data-tech="ChemBERTa" aria-pressed="false">ChemBERTa</button><button type="button" class="pill" disabled data-tech="VQE" aria-pressed="false">VQE</button></div></div>
+            <div class="skill-group" data-reveal><h3><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg>Hardware &amp; Embedded</h3><div class="skill-pills"><button type="button" class="pill" disabled data-tech="C" aria-pressed="false">C</button><button type="button" class="pill" disabled data-tech="C++" aria-pressed="false">C++</button><button type="button" class="pill" disabled data-tech="ATmega32" aria-pressed="false">ATmega32</button><button type="button" class="pill" disabled data-tech="Proteus" aria-pressed="false">Proteus</button><button type="button" class="pill" disabled data-tech="Logisim" aria-pressed="false">Logisim</button><button type="button" class="pill" disabled data-tech="MIPS Assembly" aria-pressed="false">MIPS Assembly</button></div></div>
+          </div>
+        </section>
+      </main>
 
-      <div><dt>Science and maths</dt><dd>Quantum chemistry with VQE, optimization with SciPy, interpolation, NumPy, pandas, scikit-learn, RDKit for molecules.</dd></div>
-    </dl>
-  </section>
+      <footer class="site-footer" id="contact">
+        <h2>Get in touch</h2>
+        <a href="mailto:hussainshahraz720@gmail.com">hussainshahraz720@gmail.com</a>
+      </footer>
+    </div>
   </div>
 
-  <section class="bare">
-    <h2>Projects</h2>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">GridWise</p>
-        <h3><a href="https://github.com/Morningstaaar36/gridwise-llm-energy-optimizer"><span class="sr">GridWise on GitHub: </span>Can a plain-English note change tomorrow&#x27;s power plan?</a></h3>
-        <ul class="facts"><li>Live on Azure</li><li>Checks its own schedule</li></ul>
-        <p class="stack">Python, FastAPI, LLMs, SciPy, Docker, Azure</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A campus operator has a day-ahead forecast of demand, solar power and electricity prices, plus free-text notes like &quot;the rooftop solar panels will be washed from noon to 2 PM&quot;. Some notes change the plan and some, like a moved registration deadline, do not. GridWise works out which is which and returns the cheapest valid 24-hour schedule for grid, solar and battery.</p>
-        <h4>How it works</h4>
-        <p>A language model reads each note and turns it into one of six kinds of rule, such as reduced solar output, no battery charging in a time window, or a minimum battery reserve. A solver then finds the cheapest schedule that obeys every rule, and the service checks its own answer before replying. It runs in a Docker container on Azure and anyone can call it.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">NagorMind</p>
-        <h3><a href="https://github.com/Morningstaaar36/ImpactAI"><span class="sr">NagorMind on GitHub: </span>Did the money spent on that drain actually build a drain?</a></h3>
-        <ul class="facts"><li>13 tools</li><li>Answers drawn on a map</li></ul>
-        <p class="stack">Node.js, LangChain, Llama 3.3 70B, WebSockets, Redis</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>Dhaka&#x27;s planning data is scattered across map layers, air-quality sensors and public procurement portals. NagorMind lets you ask in plain English, for example how well the hospitals cover a neighbourhood, and shows the answer on a map.</p>
-        <h4>How it works</h4>
-        <p>An AI agent decides which of its 13 tools to call and in what order. They cover OpenStreetMap, live air quality and weather, planning standards and procurement records. It streams its steps as it works, and it can check whether money spent on a drain, clinic or road shows up on the ground.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">TeamSync</p>
-        <h3><a href="https://github.com/Morningstaaar36/teamsync"><span class="sr">TeamSync on GitHub: </span>How do you build a team app out of many small services that never wait on each other?</a></h3>
-        <ul class="facts"><li>Top 10 at Therap JavaFest</li><li>Kafka events</li></ul>
-        <p class="stack">Spring Boot, Kafka, Docker, FastAPI, LangChain, Qdrant</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A team-collaboration platform with user accounts, projects, tasks, messaging, notifications and a feed. It placed in the top 10 at Therap JavaFest.</p>
-        <h4>How it works</h4>
-        <p>Each feature is its own Spring Boot service behind an API gateway, with JWT login that works across services and a separate database for each. Services announce events through Kafka with Schema Registry, and WebSockets deliver live messages and notifications. A Python FastAPI service uses LangChain and the Qdrant vector database to answer questions from the team&#x27;s own documents.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">Molecules on a quantum computer</p>
-        <h3><a href="https://github.com/Morningstaaar36/CSE-402-Numerical-Analysis-Simulation-and-Modeling-Project"><span class="sr">Molecules on a quantum computer on GitHub: </span>Can a quantum computer get a molecule&#x27;s energy right?</a></h3>
-        <ul class="facts"><li>692 runs checked against exact answers</li><li>One run on real IBM hardware</li></ul>
-        <p class="stack">Python, VQE, IBM Quantum</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A molecule&#x27;s energy changes as its atoms stretch, bend or twist, and chemists need those curves. This project computes them for eleven molecules, including hydrogen, water and ammonia, with the Variational Quantum Eigensolver.</p>
-        <h4>How it works</h4>
-        <p>Across 23 scans and 692 optimisations, every result is compared with the exact answer, and the quantum result never dropped below it, as theory requires. Full curves are then rebuilt from just a handful of points with polynomial and spline fitting, and one hydrogen curve was run on a real IBM quantum processor.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">SACA-Tox</p>
-        <h3><a href="https://github.com/Morningstaaar36/Toxicity_Prediction"><span class="sr">SACA-Tox on GitHub: </span>Is this molecule toxic? Ask it from two angles.</a></h3>
-        <ul class="facts"><li>AUROC 0.84 to 0.99 on six tests</li><li>Graph + text</li></ul>
-        <p class="stack">PyTorch, graph neural network, ChemBERTa</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>It predicts whether a molecule is toxic on six standard tests, including mutagenicity, heart toxicity, eye corrosion and biodegradability.</p>
-        <h4>How it works</h4>
-        <p>A graph neural network reads the molecule as atoms and bonds, a frozen ChemBERTa language model reads its text description (a SMILES string), and a gated fusion block combines the two views. On held-out data the AUROC score, where 1.0 is perfect, ranges from 0.84 to 0.99.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">Drug&ndash;target affinity</p>
-        <h3><a href="https://github.com/Morningstaaar36/CSE_330_PROJECT"><span class="sr">Cold-start drug&ndash;target affinity on GitHub: </span>Will a drug stick to a protein neither has been tested against?</a></h3>
-        <ul class="facts"><li>Works on unseen drugs and proteins</li><li>Team project</li></ul>
-        <p class="stack">PyTorch, graph transformers, ESM-2, ChemBERTa</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A model that predicts how strongly a drug binds to a protein. It is tested on drugs and proteins it has never seen, which is the hard case in real drug discovery.</p>
-        <h4>How it works</h4>
-        <p>The molecule and the protein&#x27;s binding pocket are each turned into a graph. Two large pretrained models, ChemBERTa for molecules and ESM-2 for proteins, first teach the graph encoders which molecules and proteins are alike. Attention then links the drug&#x27;s atoms to the pocket&#x27;s residues to predict the binding strength. On the Davis kinase benchmark it had the lowest error of the compared methods on new drugs. Built with two teammates for the Machine Learning course.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">SFUGAG</p>
-        <h3><a href="https://github.com/Morningstaaar36/SFUGAG"><span class="sr">SFUGAG on GitHub: </span>Can a model stay fair on data it has no labels for?</a></h3>
-        <ul class="facts"><li>No source data, no labels</li><li>Paper under review</li></ul>
-        <p class="stack">PyTorch, PyTorch Geometric</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A graph model trained on one network often becomes unfair when it is moved to a new one. The usual fixes need the original training data or labels on the new network, and both are often unavailable.</p>
-        <h4>How it works</h4>
-        <p>SFUGAG adapts the model using only a frozen task encoder and a small sensitive-attribute head from the source. On the new network it reads only node features and connections. This is research code for a paper under review.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">CanonNet</p>
-        <h3><a href="https://github.com/Morningstaaar36/geo_canon"><span class="sr">CanonNet on GitHub: </span>Every 3D scan arrives tilted. Can geometry alone stand it upright?</a></h3>
-        <ul class="facts"><li>No training</li><li>21 object types</li></ul>
-        <p class="stack">Python, point clouds, S3DIS</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>3D scans come out at whatever angle the scanner was held, so two scans of the same chair cannot be compared directly. Most deep-learning pipelines just train on random rotations and hope for the best.</p>
-        <h4>How it works</h4>
-        <p>CanonNet finds a standard upright pose with a fixed recipe: principal axes, then symmetry detection, then a rule for each of 21 object classes. No network or training is involved, and an interactive browser demo is included.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">Moderation platform</p>
-        <h3><a href="https://github.com/Morningstaaar36/Reddit-Clone"><span class="sr">Moderation platform on GitHub: </span>How does a community site enforce its rules across separate services?</a></h3>
-        <ul class="facts"><li>Lock, pin, remove, ban</li><li>Auto-moderation rules</li></ul>
-        <p class="stack">Spring Boot, microservices, React</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A Reddit-style community site with communities, posts, threaded comments and voting, plus a full toolkit for moderators.</p>
-        <h4>How it works</h4>
-        <p>Moderators can lock, pin, remove or approve posts, ban users per community, write AutoModerator rules in YAML, and review a mod queue and mod log. Communities, content, moderation and messaging are separate Spring Boot services behind a React front end, and they coordinate over HTTP.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">SynapseSupply</p>
-        <h3><a href="https://github.com/Morningstaaar36/SynapseSupply"><span class="sr">SynapseSupply on GitHub: </span>Why do shops run out before Eid and drown in stock in the monsoon?</a></h3>
-        <ul class="facts"><li>7-day demand forecast</li><li>Made-up data, real method</li></ul>
-        <p class="stack">Python, neural networks, PostgreSQL</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>Shops in Bangladesh run out of stock during Eid and sit on too much in the monsoon, while one central warehouse has to split limited supply between them.</p>
-        <h4>How it works</h4>
-        <p>Two models forecast each shop&#x27;s demand for the next seven days and estimate what the warehouse can supply (R² of about 0.85 to 0.88 on test data), and a PostgreSQL schema records requests and decisions. The data is synthetic, so the scores show the method works rather than real-world accuracy. Negotiation agents are planned next.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">UniWorld Gateway</p>
-        <h3><a href="https://github.com/Morningstaaar36/UniWorld-Gateway"><span class="sr">UniWorld Gateway on GitHub: </span>Applying to ten universities shouldn&#x27;t mean typing your details ten times.</a></h3>
-        <ul class="facts"><li>One form, many programmes</li><li>Shows what&#x27;s missing</li></ul>
-        <p class="stack">Django, PostgreSQL</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>Applying to several universities abroad usually means retyping the same transcripts, test scores and personal details into every portal.</p>
-        <h4>How it works</h4>
-        <p>A student keeps one application and fills it in section by section, from personal details to academic records and GRE, GMAT, IELTS or TOEFL scores. It remembers where they stopped, lists every incomplete section before submitting, stores documents like transcripts as PDFs, and lets them attach the application to as many programmes as they like.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">Voice-controlled robot car</p>
-        <h3><a href="https://github.com/Morningstaaar36/CSE_316"><span class="sr">Voice-controlled robot car on GitHub: </span>Say &quot;left&quot; and a car turns. Then it stops before it hits the wall.</a></h3>
-        <ul class="facts"><li>Voice and Bluetooth control</li><li>Automatic obstacle stop</li></ul>
-        <p class="stack">C, ATmega32, Bluetooth, Proteus</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A two-motor robot car that you drive from your phone, with on-screen buttons or voice commands.</p>
-        <h4>How it works</h4>
-        <p>An ATmega32 microcontroller runs the motors through an L298N driver and talks to the phone over an HC-05 Bluetooth module. Ultrasonic HC-SR04 distance sensors at the front and back stop the car by itself before it drives into an obstacle.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="pl">
-        <p class="kicker">A processor from logic gates</p>
-        <h3><a href="https://github.com/Morningstaaar36/CSE_210"><span class="sr">A processor from logic gates on GitHub: </span>Can you build a computer out of nothing but logic gates?</a></h3>
-        <ul class="facts"><li>16 instructions</li><li>Own assembler</li></ul>
-        <p class="stack">Logisim, C++, MIPS assembly</p>
-      </div>
-      <div class="pr">
-        <h4>What it is</h4>
-        <p>A single-cycle MIPS processor built from logic gates in the Logisim simulator, with a register file, instruction and data memory, an ALU and a control unit.</p>
-        <h4>How it works</h4>
-        <p>It runs 16 instructions, including add, subtract, load, store, branch and jump. A C++ assembler turns MIPS assembly into the machine code that is loaded into its instruction memory.</p>
-        <span class="open" aria-hidden="true">Open on GitHub</span>
-      </div>
-    </article>
-  </section>
-
-  <footer>All the code is on <a href="https://github.com/Morningstaaar36">github.com/Morningstaaar36</a>.</footer>
-</main>
+  <dialog class="palette" id="palette" aria-labelledby="palette-title">
+    <div class="palette-head">
+      <h2 id="palette-title" class="sr-only">Search portfolio</h2>
+      <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <label for="palette-query" class="sr-only">Find a project, skill or link</label>
+      <input id="palette-query" type="text" role="combobox" aria-autocomplete="list" aria-controls="palette-results"
+        aria-expanded="false" placeholder="Find a project, skill or link" autocomplete="off" spellcheck="false">
+      <button class="palette-close" type="button" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <ul id="palette-results" class="palette-results" role="listbox" aria-label="Search results"></ul>
+    <p class="palette-empty" role="status" hidden>No matching projects, skills or links.</p>
+    <div class="palette-foot" aria-hidden="true">
+      <span><kbd>↑</kbd> <kbd>↓</kbd> Navigate</span><span><kbd>↵</kbd> Select</span><span><kbd>Esc</kbd> Close</span>
+    </div>
+  </dialog>
 </body>
 </html>
